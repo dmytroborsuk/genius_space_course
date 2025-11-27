@@ -1,0 +1,22 @@
+{
+  "name": "genius_space_course",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "devDependencies": {
+    "prettier": "^3.7.1"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dmytroborsuk/genius_space_course.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dmytroborsuk/genius_space_course/issues"
+  },
+  "homepage": "https://github.com/dmytroborsuk/genius_space_course#readme"
+}
